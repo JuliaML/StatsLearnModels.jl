@@ -88,7 +88,7 @@ function _common_kwargs(t)
 
   labels = map(vars) do var
     if var ∈ t.labels
-      styled"{(foreground=#DB1F48,weight=bold):$var}"
+      styled"{(foreground=#FF7E70,weight=bold):$var}"
     else
       styled"{(foreground=#98AA7A,weight=bold):$var}"
     end
